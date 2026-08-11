@@ -1,0 +1,93 @@
+/* ==================================================
+   CATERING Bu. Tatik - STYLE
+   Bagian yang paling sering diganti ada di :root
+   ================================================== */
+
+:root{
+  --cream:#fff9e8;
+  --white:#fff;
+  --orange:#ff7a21;
+  --pink:#ff4f78;
+  --green:#70b52c;
+  --blue:#3a9ed8;
+  --brown:#5a321d;
+  --shadow:0 10px 25px #5a321d18;
+}
+
+/* DASAR */
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:var(--brown);background:var(--cream)}
+a{text-decoration:none;color:inherit}
+
+/* NAVBAR */
+nav{position:sticky;top:0;z-index:10;background:#fff9e8ee;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eadbb8}
+.logo{font-size:23px;font-weight:900;color:var(--orange)}
+.logo span{color:var(--pink)}
+.nav-menu{display:flex;gap:20px;font-weight:bold}
+.nav-menu a:hover{color:var(--orange)}
+
+/* HOME */
+.hero{padding:90px 20px;text-align:center;background:linear-gradient(135deg,#fff0a5,#fff9e8,#ffe0a5)}
+.hero-content{max-width:850px;margin:auto}
+.badge{background:var(--green);color:white;padding:9px 18px;border-radius:30px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,75px);line-height:1;margin:22px 0 15px}
+h1 span{color:var(--orange)}
+.hero p{font-size:18px;line-height:1.7}
+.btn{display:inline-block;background:var(--orange);color:white;padding:14px 22px;border-radius:30px;font-weight:bold;margin:8px;box-shadow:var(--shadow)}
+.btn-light{background:white;color:var(--green);border:2px solid var(--green)}
+
+/* SECTION */
+section{padding:65px 6%;max-width:1200px;margin:auto}
+.white{max-width:none;background:white}
+.title{text-align:center;margin-bottom:30px}
+.title small{color:var(--orange);font-weight:900;letter-spacing:2px}
+.title h2{font-size:36px;margin:8px 0}
+
+/* KARTU PRODUK */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cards article{background:white;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);padding-bottom:20px}
+.cards img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
+.cards h3,.cards p{margin:15px 20px}
+.cards h3{font-size:24px}
+
+/* HARGA */
+.prices{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prices div{padding:22px;background:var(--cream);border-radius:20px;text-align:center;box-shadow:var(--shadow)}
+.prices b,.prices strong,.prices span{display:block}
+.prices strong{font-size:28px;color:var(--orange);margin:8px 0}
+
+/* MENU */
+.menus{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.menu{background:white;padding:25px;border-radius:20px;box-shadow:var(--shadow)}
+.menu h3{color:var(--orange);font-size:24px}
+.menu p{padding:9px 0;border-bottom:1px dashed #ddd;display:flex;justify-content:space-between;gap:10px}
+
+/* SNACK */
+.snacks{max-width:900px;margin:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.snacks span{background:#fff1b8;padding:12px 18px;border-radius:30px;font-weight:bold}
+
+/* PO */
+.po{max-width:850px;margin:auto;background:white;padding:20px;border-radius:22px;box-shadow:var(--shadow)}
+.po p{padding:14px;margin:0;border-bottom:1px dashed #ddd}
+.po p:last-child{border:0}
+.po i{display:inline-grid;place-items:center;width:32px;height:32px;background:var(--orange);color:white;border-radius:50%;font-style:normal;font-weight:bold;margin-right:10px}
+
+/* KONTAK */
+.contact{max-width:none;text-align:center;background:linear-gradient(135deg,var(--green),#4c9d39);color:white}
+.contact h2{font-size:38px;margin:0}
+.contact a{display:inline-block;background:white;color:var(--brown);padding:14px 20px;border-radius:30px;font-weight:bold;margin:8px}
+
+/* FOOTER */
+footer{text-align:center;background:#4f2e1d;color:white;padding:20px}
+
+/* HP */
+@media(max-width:800px){
+  .nav-menu{display:none}
+  .cards,.menus{grid-template-columns:1fr}
+  .prices{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:500px){
+  section{padding:50px 15px}
+  .prices{grid-template-columns:1fr}
+  h1{font-size:50px}
+}
